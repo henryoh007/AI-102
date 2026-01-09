@@ -1,0 +1,9 @@
+POST https://search30004040.search.windows.net/indexes/azureblob-index02/docs/search?api-version=2024-07-01
+Content-Type: application/json
+api-key: 
+
+{
+    "search": "Who all have given expert quotes on GenAI",
+    "searchMode": "any",
+    "queryType": "simple"
+}
